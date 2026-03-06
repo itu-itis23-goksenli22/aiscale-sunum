@@ -1,0 +1,10 @@
+.claude/
+.DS_Store
+node_modules/
+*.zip
+generate_images.py
+__pycache__/
+*.mp4
+*.pdf
+Ekran Resmi*
+assets/images/generated/

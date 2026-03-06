@@ -1,0 +1,85 @@
+{
+  "model": "gemini-3.1-flash-image-preview",
+  "total": 15,
+  "success": 8,
+  "failed": 0,
+  "skipped": 7,
+  "elapsed_seconds": 135.7,
+  "results": [
+    {
+      "id": "img_02_poverty",
+      "status": "skipped",
+      "path": "/Users/Hakan/aiscale_sunum/assets/images/generated/img_02_poverty.png"
+    },
+    {
+      "id": "img_04_maldives",
+      "status": "skipped",
+      "path": "/Users/Hakan/aiscale_sunum/assets/images/generated/img_04_maldives.png"
+    },
+    {
+      "id": "img_05_lake_como",
+      "status": "skipped",
+      "path": "/Users/Hakan/aiscale_sunum/assets/images/generated/img_05_lake_como.png"
+    },
+    {
+      "id": "img_06_skyline",
+      "status": "skipped",
+      "path": "/Users/Hakan/aiscale_sunum/assets/images/generated/img_06_skyline.png"
+    },
+    {
+      "id": "img_07_wealthy",
+      "status": "skipped",
+      "path": "/Users/Hakan/aiscale_sunum/assets/images/generated/img_07_wealthy.png"
+    },
+    {
+      "id": "img_08_milan",
+      "status": "skipped",
+      "path": "/Users/Hakan/aiscale_sunum/assets/images/generated/img_08_milan.png"
+    },
+    {
+      "id": "img_03_inflation_ai",
+      "status": "success",
+      "path": "/Users/Hakan/aiscale_sunum/assets/images/generated/img_03_inflation_ai.png"
+    },
+    {
+      "id": "img_09_testimonials",
+      "status": "success",
+      "path": "/Users/Hakan/aiscale_sunum/assets/images/generated/img_09_testimonials.png"
+    },
+    {
+      "id": "img_11_pie_chart",
+      "status": "skipped",
+      "path": "/Users/Hakan/aiscale_sunum/assets/images/generated/img_11_pie_chart.png"
+    },
+    {
+      "id": "img_01_earnings",
+      "status": "success",
+      "path": "/Users/Hakan/aiscale_sunum/assets/images/generated/img_01_earnings.png"
+    },
+    {
+      "id": "img_10_bad_good_debt",
+      "status": "success",
+      "path": "/Users/Hakan/aiscale_sunum/assets/images/generated/img_10_bad_good_debt.png"
+    },
+    {
+      "id": "img_13_golden_ticket",
+      "status": "success",
+      "path": "/Users/Hakan/aiscale_sunum/assets/images/generated/img_13_golden_ticket.png"
+    },
+    {
+      "id": "img_12_scarcity",
+      "status": "success",
+      "path": "/Users/Hakan/aiscale_sunum/assets/images/generated/img_12_scarcity.png"
+    },
+    {
+      "id": "img_14_guarantee",
+      "status": "success",
+      "path": "/Users/Hakan/aiscale_sunum/assets/images/generated/img_14_guarantee.png"
+    },
+    {
+      "id": "img_15_majority_vs_wealthy",
+      "status": "success",
+      "path": "/Users/Hakan/aiscale_sunum/assets/images/generated/img_15_majority_vs_wealthy.png"
+    }
+  ]
+}

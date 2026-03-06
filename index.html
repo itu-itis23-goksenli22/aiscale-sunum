@@ -1,0 +1,1448 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920">
+  <title>AI Scale App - Oto Seminer</title>
+
+  <!-- Reveal.js -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/theme/black.css">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Custom Theme -->
+  <link rel="stylesheet" href="assets/css/custom-theme.css">
+
+  <style>
+    /* Inline critical overrides */
+    .reveal .slides > section { overflow: hidden; }
+    .section-tag {
+      display: inline-block;
+      background: rgba(55, 202, 55, 0.15);
+      border: 1px solid rgba(55, 202, 55, 0.3);
+      color: #37ca37;
+      font-size: 0.5em;
+      padding: 4px 16px;
+      border-radius: 20px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    .photo-grid { display: grid; gap: 12px; }
+    .photo-grid img {
+      width: 100%; height: 100%; object-fit: cover; border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+    }
+    .photo-grid.g2x2 { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; max-height: 600px; }
+    .photo-grid.g3x2 { grid-template-columns: 1fr 1fr 1fr; grid-template-rows: 1fr 1fr; max-height: 500px; }
+    .stat-row { display: flex; gap: 32px; justify-content: center; align-items: stretch; }
+    .stat-box { flex: 1; text-align: center; padding: 32px; }
+    .reveal .slides section .big-heading {
+      font-size: 3.5em; font-weight: 900; line-height: 1.1;
+    }
+    .badge-green {
+      display: inline-block; background: var(--accent-green); color: #000;
+      padding: 4px 12px; border-radius: 6px; font-weight: 700; font-size: 0.7em;
+    }
+    .org-children { display: flex; gap: 40px; justify-content: center; margin-top: 16px; }
+    .vertical-timeline { position: relative; padding-left: 60px; }
+    .vertical-timeline::before {
+      content: ''; position: absolute; left: 20px; top: 0; bottom: 0;
+      width: 2px; background: rgba(55,202,55,0.2);
+    }
+    .timeline-item {
+      position: relative; margin-bottom: 28px; opacity: 0; transform: translateX(20px);
+    }
+    .present .timeline-item { animation: fadeInUp 0.6s ease forwards; }
+    .present .timeline-item:nth-child(1) { animation-delay: 0.3s; }
+    .present .timeline-item:nth-child(2) { animation-delay: 0.9s; }
+    .present .timeline-item:nth-child(3) { animation-delay: 1.5s; }
+    .present .timeline-item:nth-child(4) { animation-delay: 2.1s; }
+    .present .timeline-item:nth-child(5) { animation-delay: 2.7s; }
+    .timeline-item::before {
+      content: attr(data-step); position: absolute; left: -60px; top: 0;
+      width: 40px; height: 40px; background: var(--accent-green); color: #000;
+      border-radius: 50%; display: flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 1.1em;
+    }
+    .guarantee-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 800px; }
+    .guarantee-card {
+      background: var(--bg-card); border: 1px solid var(--border-card);
+      border-radius: 12px; padding: 24px; text-align: center;
+    }
+    .guarantee-card .check { color: var(--accent-green); font-size: 1.5em; margin-bottom: 8px; }
+  </style>
+</head>
+<body>
+  <!-- Particle Background -->
+  <div id="particles-bg"></div>
+  <div class="circuit-bg"></div>
+
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- ============================================ -->
+      <!-- BÖLÜM 1: AÇILIŞ (Slayt 1-3) -->
+      <!-- ============================================ -->
+
+      <!-- Slayt 1: Hoş Geldiniz -->
+      <section data-autoslide="15000" data-background="#000000">
+        <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh; text-align:center;">
+          <div class="scale-in" style="margin-bottom:40px;">
+            <img src="assets/images/screenshots/fiyat_p1_img2.png" alt="AI Scale Logo" style="width:140px; height:140px;" onerror="this.style.display='none'">
+          </div>
+          <h1 class="shimmer-text scale-in" style="font-size:3.2em; text-align:center; margin-bottom:16px;">
+            YAPAY ZEKA İLE KAZAN
+          </h1>
+          <p class="fade-in d2 text-muted" style="font-size:1.2em; text-align:center; max-width:700px;">
+            Kodlama veya Teknik Bilgi Olmadan Yüksek Nakit Akışı Olan<br>Bir Yapay Zeka İşletmesi Kurun
+          </p>
+          <div class="accent-line fade-in d3" style="margin:24px auto; width:0;"></div>
+          <p class="fade-in d4" style="font-size:0.85em; color:var(--accent-green); text-align:center;">
+            aiscaleapp.com/firsat
+          </p>
+        </div>
+      </section>
+
+      <!-- Slayt 2: Fırsat -->
+      <section data-autoslide="45000" data-auto-animate>
+        <div style="padding-top:80px;">
+          <span class="section-tag fade-in">Fırsatınız</span>
+          <h2 class="fade-in d1" style="font-size:2.4em;">Şirketler Yapay Zeka İçin<br><span class="text-green">Hâlâ Fazlasıyla</span> Para Harcıyor</h2>
+          <div class="accent-line"></div>
+          <div style="margin-top:40px;">
+            <div class="glass-card fade-in d2" style="margin-bottom:20px; display:flex; align-items:center; gap:20px;">
+              <span style="font-size:2em;">🤖</span>
+              <div>
+                <strong>Outreach, Lead Generation, Onboarding</strong>
+                <p class="text-muted text-sm" style="margin:4px 0 0 0;">Gibi işler artık tamamen yapay zeka ajanları tarafından yapılabiliyor.</p>
+              </div>
+            </div>
+            <div class="glass-card fade-in d3" style="margin-bottom:20px; display:flex; align-items:center; gap:20px;">
+              <span style="font-size:2em;">🌉</span>
+              <div>
+                <strong>Biz, sizi bu dönüşümün köprüsü haline getiriyoruz</strong>
+                <p class="text-muted text-sm" style="margin:4px 0 0 0;">Karmaşık yazılımlara, kodlara ya da büyük masraflara ihtiyaç duymadan.</p>
+              </div>
+            </div>
+            <div class="glass-card fade-in d4" style="display:flex; align-items:center; gap:20px;">
+              <span style="font-size:2em;">💰</span>
+              <div>
+                <strong>Kanıtlanmış yapay zeka ajanlarıyla yalın ve yüksek kârlı bir iş</strong>
+                <p class="text-muted text-sm" style="margin:4px 0 0 0;">Gerçek sonuçlar sunan bir sistem kurmanızı sağlıyoruz.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- YENİ Slayt: Kazanç Kanıtı Kolajı (Nano Banana 2) -->
+      <section data-autoslide="12000" class="slide-fullbg">
+        <div class="bg-img ken-burns" style="background-image:url('assets/images/generated_web/img_01_earnings.jpg');"></div>
+        <div class="bg-dim"></div>
+        <div class="slide-content">
+          <div class="overlay-band scale-in">
+            <span class="section-tag" style="margin-bottom:12px;">Kanıtlanmış Sonuçlar</span>
+            <h2 style="font-size:2.8em; font-weight:900; margin:0;">GERÇEK<br><span class="text-green">KAZANÇLAR</span></h2>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slayt 3: Dikkat Çekici İstatistik -->
+      <section data-autoslide="30000">
+        <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh; text-align:center;">
+          <span class="section-tag">Müşteri Performans Verileri</span>
+          <p class="text-muted fade-in" style="margin-bottom:40px; font-size:0.85em;">
+            660'dan fazla işletme arasında yapılan bir ankette, 100'den fazla katılımcıdan elde edilen verilere göre;
+          </p>
+          <div class="stat-row">
+            <div class="stat-box glass-card scale-in">
+              <div class="counter-number green-glow" data-count-to="18105" data-prefix="$">$0</div>
+              <div class="counter-label mt-2">Aylık Ortalama Gelir</div>
+            </div>
+            <div class="stat-box glass-card scale-in" style="animation-delay:0.3s;">
+              <div class="counter-number" data-count-to="308960" data-prefix="$">$0</div>
+              <div class="counter-label mt-2">Toplam Ortalama Kazanç</div>
+            </div>
+            <div class="stat-box glass-card scale-in" style="animation-delay:0.6s;">
+              <div class="counter-number" data-count-to="3028" data-prefix="$">$0</div>
+              <div class="counter-label mt-2">Aylık Ortalama Hizmet Bedeli</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================ -->
+      <!-- BÖLÜM 2: KİŞİSEL HİKAYE (Slayt 4-13) -->
+      <!-- ============================================ -->
+
+      <!-- Slayt 4: Beni Tanıyın -->
+      <section data-autoslide="8000" data-auto-animate>
+        <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh; text-align:center;">
+          <h2 data-id="story-title" class="shimmer-text" style="font-size:3em;">BENİ TANIYIN</h2>
+          <div class="accent-line" style="margin:16px auto;"></div>
+          <p class="text-muted fade-in d1" style="font-size:1.1em;">Baturalp Tunalı'nın Hikayesi</p>
+        </div>
+      </section>
+
+      <!-- Slayt 5: Çocukluk 1 -->
+      <section data-autoslide="6000">
+        <div style="display:flex; align-items:center; justify-content:center; height:100vh; gap:60px;">
+          <div class="polaroid tilt-left ken-burns scale-in">
+            <img src="assets/images/baturalp/webinar_p2_img2.jpeg" alt="Çocukluk">
+          </div>
+          <div class="fade-in d2" style="max-width:400px;">
+            <span class="section-tag">Başlangıç</span>
+            <h3 style="font-size:1.6em;">Her şey küçük bir çocuğun<br><span class="text-green">büyük hayalleriyle</span> başladı</h3>
+          </div>
+        </div>
+        <div class="timeline-bar"><div class="fill" style="width:10%;"></div></div>
+      </section>
+
+      <!-- Slayt 6: Çocukluk 2 -->
+      <section data-autoslide="6000">
+        <div style="display:flex; align-items:center; justify-content:center; height:100vh; gap:60px;">
+          <div class="fade-in" style="max-width:400px;">
+            <h3 style="font-size:1.6em;">Enerjisi ve tutkusuyla<br><span class="text-green">fark yaratan</span> bir çocuk</h3>
+          </div>
+          <div class="polaroid tilt-right ken-burns scale-in">
+            <img src="assets/images/baturalp/webinar_p3_img2.jpeg" alt="Çocukluk 2">
+          </div>
+        </div>
+        <div class="timeline-bar"><div class="fill" style="width:20%;"></div></div>
+      </section>
+
+      <!-- Slayt 7: Üniversite -->
+      <section data-autoslide="6000">
+        <div style="display:flex; align-items:center; justify-content:center; height:100vh; gap:60px;">
+          <div class="polaroid no-tilt ken-burns scale-in">
+            <img src="assets/images/baturalp/webinar_p5_img2.jpeg" alt="Üniversite">
+          </div>
+          <div class="fade-in d2" style="max-width:400px;">
+            <span class="section-tag">Eğitim</span>
+            <h3 style="font-size:1.5em;">Central Connecticut<br>State University</h3>
+            <p class="text-muted text-sm">Amerika'da mühendislik eğitimi</p>
+          </div>
+        </div>
+        <div class="timeline-bar"><div class="fill" style="width:30%;"></div></div>
+      </section>
+
+      <!-- Slayt 8: Mezuniyet -->
+      <section data-autoslide="6000">
+        <div style="display:flex; align-items:center; justify-content:center; height:100vh; gap:60px;">
+          <div class="fade-in" style="max-width:400px;">
+            <span class="section-tag">Başarı</span>
+            <h3 style="font-size:1.5em;">Mezuniyet ve<br><span class="text-green">yeni başlangıçlar</span></h3>
+          </div>
+          <div class="polaroid tilt-left ken-burns scale-in">
+            <img src="assets/images/baturalp/webinar_p7_img2.jpeg" alt="Mezuniyet">
+          </div>
+        </div>
+        <div class="timeline-bar"><div class="fill" style="width:40%;"></div></div>
+      </section>
+
+      <!-- Slayt 9: Askerlik -->
+      <section data-autoslide="6000">
+        <div style="display:flex; align-items:center; justify-content:center; height:100vh; gap:60px;">
+          <div class="polaroid tilt-right ken-burns scale-in">
+            <img src="assets/images/baturalp/webinar_p8_img2.jpeg" alt="Askerlik">
+          </div>
+          <div class="fade-in d2" style="max-width:400px;">
+            <span class="section-tag">Askerlik</span>
+            <h3 style="font-size:1.5em;">Vatan görevi ve<br><span class="text-green">disiplin</span></h3>
+          </div>
+        </div>
+        <div class="timeline-bar"><div class="fill" style="width:50%;"></div></div>
+      </section>
+
+      <!-- Slayt 10: Askerlik Terhis -->
+      <section data-autoslide="6000">
+        <div style="display:flex; align-items:center; justify-content:center; height:100vh; gap:60px;">
+          <div class="fade-in" style="max-width:400px;">
+            <h3 style="font-size:1.5em;">Ailenin<br><span class="text-green">gururlu</span> desteği</h3>
+          </div>
+          <div class="polaroid no-tilt ken-burns scale-in">
+            <img src="assets/images/baturalp/webinar_p10_img2.jpeg" alt="Askerlik Aile">
+          </div>
+        </div>
+        <div class="timeline-bar"><div class="fill" style="width:55%;"></div></div>
+      </section>
+
+      <!-- Slayt 11: Kurumsal Kariyer -->
+      <section data-autoslide="12000">
+        <div style="padding-top:60px;">
+          <span class="section-tag fade-in">Kurumsal Kariyer</span>
+          <h2 class="fade-in d1" style="font-size:2em;">Dünyanın En Büyük Şirketlerinde</h2>
+          <div class="accent-line"></div>
+
+          <div style="display:flex; gap:40px; margin-top:30px; align-items:center;">
+            <div style="flex:1;" class="fade-in d2">
+              <div class="org-chart">
+                <div class="org-node" style="background:rgba(128,0,128,0.3); border-color:rgba(128,0,128,0.5);">UTC</div>
+                <div class="org-line"></div>
+                <div class="org-children">
+                  <div class="org-node" style="font-size:0.75em;">Aerospace</div>
+                  <div class="org-node" style="font-size:0.75em; background:rgba(55,202,55,0.2); border-color:var(--accent-green);">CARRIER</div>
+                  <div class="org-node" style="font-size:0.75em;">OTIS</div>
+                </div>
+              </div>
+              <div style="margin-top:30px; text-align:center;">
+                <span style="font-size:1.8em; font-weight:800; color:var(--accent-blue);">SIEMENS</span>
+                <p class="text-muted text-sm" style="margin-top:4px;">Proje Yönetimi</p>
+              </div>
+            </div>
+            <div style="flex:1;" class="fade-in d3">
+              <div class="polaroid no-tilt" style="max-width:400px;">
+                <img src="assets/images/baturalp/webinar_p12_img2.jpeg" alt="Kurumsal">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slayt 12: Sertifikalar & HVAC -->
+      <section data-autoslide="8000">
+        <div style="padding-top:60px;">
+          <span class="section-tag fade-in">Uzmanlık</span>
+          <h2 class="fade-in d1" style="font-size:2em;">Sertifikalar & Teknik Yetkinlik</h2>
+          <div class="accent-line"></div>
+
+          <div style="display:flex; gap:40px; margin-top:30px;">
+            <div style="flex:1;" class="fade-in d2">
+              <div class="polaroid no-tilt" style="max-width:450px;">
+                <img src="assets/images/baturalp/webinar_p15_img4.jpeg" alt="Sertifikalar" onerror="this.parentElement.style.display='none'">
+              </div>
+            </div>
+            <div style="flex:1;" class="fade-in d3">
+              <div class="glass-card" style="margin-bottom:16px;">
+                <h3 class="text-green" style="font-size:1.4em; margin-bottom:8px;">HVAC NEDİR?</h3>
+                <p class="text-muted" style="font-size:0.85em; line-height:1.6;">
+                  İnsanların bulunduğu ortamlardaki hava kalitesini arttırmak ve optimum sıcaklığı sağlayan sistemdir
+                </p>
+              </div>
+              <p class="text-muted text-sm">Siemens Sertifikalı Mühendis<br>Boğaziçi Üniversitesi Yüksek Lisans</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slayt 13: Özgürlüğe Geçiş -->
+      <section data-autoslide="10000">
+        <div style="padding-top:60px;">
+          <span class="section-tag fade-in">Dijital Özgürlük</span>
+          <h2 class="fade-in d1" style="font-size:2em;">Kurumsal Hayattan <span class="text-green">Dijital Özgürlüğe</span></h2>
+          <div class="accent-line"></div>
+
+          <div class="photo-grid g3x2 fade-in d2" style="margin-top:24px; max-height:550px;">
+            <img src="assets/images/baturalp/webinar_p17_img4.jpeg" alt="Paris" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22><rect fill=%22%230a0a0a%22 width=%22300%22 height=%22300%22/></svg>'">
+            <img src="assets/images/baturalp/webinar_p18_img4.jpeg" alt="Sörf" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22><rect fill=%22%230a0a0a%22 width=%22300%22 height=%22300%22/></svg>'">
+            <img src="assets/images/baturalp/webinar_p20_img4.jpeg" alt="Bali" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22><rect fill=%22%230a0a0a%22 width=%22300%22 height=%22300%22/></svg>'">
+            <img src="assets/images/baturalp/webinar_p21_img4.jpeg" alt="Hawaii" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22><rect fill=%22%230a0a0a%22 width=%22300%22 height=%22300%22/></svg>'">
+            <img src="assets/images/baturalp/webinar_p22_img4.jpeg" alt="Dolphin" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22><rect fill=%22%230a0a0a%22 width=%22300%22 height=%22300%22/></svg>'">
+            <img src="assets/images/baturalp/webinar_p23_img4.jpeg" alt="Skydive" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22><rect fill=%22%230a0a0a%22 width=%22300%22 height=%22300%22/></svg>'">
+          </div>
+        </div>
+      </section>
+
+      <!-- YENİ Slayt: Maldivler Lüks Kolaj (Nano Banana 2) -->
+      <section data-autoslide="10000" class="slide-fullbg">
+        <div class="bg-img ken-burns" style="background-image:url('assets/images/generated_web/img_04_maldives.jpg');"></div>
+        <div class="bg-dim" style="background:rgba(0,0,0,0.3);"></div>
+        <div class="slide-content" style="justify-content:flex-end; padding-bottom:120px;">
+          <div class="location-label scale-in">
+            <span style="color:var(--accent-green);">MALDIVLER</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- YENİ Slayt: Lake Como (Nano Banana 2) -->
+      <section data-autoslide="10000" class="slide-fullbg">
+        <div class="bg-img ken-burns" style="background-image:url('assets/images/generated_web/img_05_lake_como.jpg');"></div>
+        <div class="bg-dim" style="background:rgba(0,0,0,0.3);"></div>
+        <div class="slide-content" style="justify-content:flex-end; padding-bottom:120px;">
+          <div class="location-label scale-in">
+            <span style="color:#fff;">LAKE COMO</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- YENİ Slayt: İstanbul Skyline (Nano Banana 2) -->
+      <section data-autoslide="10000" class="slide-fullbg">
+        <div class="bg-img ken-burns" style="background-image:url('assets/images/generated_web/img_06_skyline.jpg');"></div>
+        <div class="bg-dim" style="background:rgba(0,0,0,0.25);"></div>
+        <div class="vertical-text">İSTANBUL</div>
+        <div class="slide-content" style="justify-content:flex-end; padding-bottom:120px;">
+          <div class="location-label scale-in">
+            <span style="color:var(--accent-green);">İSTANBUL</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- YENİ Slayt: Milan Galleria (Nano Banana 2) -->
+      <section data-autoslide="10000" class="slide-fullbg">
+        <div class="bg-img ken-burns" style="background-image:url('assets/images/generated_web/img_08_milan.jpg');"></div>
+        <div class="bg-dim" style="background:rgba(0,0,0,0.3);"></div>
+        <div class="slide-content" style="justify-content:flex-end; padding-bottom:120px;">
+          <div class="location-label scale-in">
+            <span style="color:#fff;">MİLAN, İTALYA</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================ -->
+      <!-- BÖLÜM 3: PAZAR & PROBLEM -->
+      <!-- ============================================ -->
+
+      <!-- YENİ Slayt: Yoksulluk / Çoğunluk (Nano Banana 2) -->
+      <section data-autoslide="12000" class="slide-fullbg">
+        <div class="bg-img" style="background-image:url('assets/images/generated_web/img_02_poverty.jpg');"></div>
+        <div class="bg-dim" style="background:rgba(0,0,0,0.4);"></div>
+        <div class="slide-content">
+          <div class="overlay-band scale-in">
+            <h2 style="font-size:3.5em; font-weight:900; margin:0; letter-spacing:0.05em;">ÇOĞUNLUK</h2>
+            <p class="text-muted" style="margin-top:12px; font-size:1.1em;">Hayatı boyunca başkası için çalışmaya mahkum</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- YENİ Slayt: Majority vs Wealthy Karşılaştırma (Nano Banana 2) -->
+      <section data-autoslide="15000" class="slide-fullbg">
+        <div class="bg-img" style="background-image:url('assets/images/generated_web/img_15_majority_vs_wealthy.jpg');"></div>
+        <div class="bg-dim" style="background:rgba(0,0,0,0.35);"></div>
+        <div class="slide-content">
+          <div style="display:flex; gap:200px; align-items:center;">
+            <div class="overlay-band fade-in" style="text-align:center;">
+              <h3 style="font-size:2em; font-weight:900; color:#ff4444; margin:0;">ÇOĞUNLUK</h3>
+              <p class="text-muted" style="margin-top:8px;">Enflasyon + AI Tehdidi</p>
+            </div>
+            <div class="overlay-band fade-in d2" style="text-align:center;">
+              <h3 style="font-size:2em; font-weight:900; color:var(--accent-green); margin:0;">ZENGİNLER</h3>
+              <p class="text-muted" style="margin-top:8px;">AI ile Büyüme</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slayt: AI Pazar Değişimi (bg: Enflasyon+AI görseli) -->
+      <section data-autoslide="30000" style="position:relative;">
+        <div class="bg-overlay-img" style="background-image:url('assets/images/generated_web/img_03_inflation_ai.jpg');"></div>
+        <div style="display:flex; flex-direction:column; justify-content:center; height:100vh; padding:0 80px; position:relative; z-index:1;">
+          <span class="section-tag fade-in">Devrin Fırsatı</span>
+          <h2 class="fade-in d1 big-heading">
+            Şirketler yapay zeka ajanlarının<br>
+            <span class="text-green">daha iyi, daha hızlı ve daha ucuza</span><br>
+            yapabileceği işler için hâlâ fazlasıyla para harcıyor.
+          </h2>
+          <div class="accent-line"></div>
+          <p class="fade-in d3 text-muted text-lg" style="max-width:800px; line-height:1.6;">
+            Outreach, lead generation, onboarding ve operasyonel hizmetler gibi işler artık tamamen yapay zeka ajanları tarafından yapılabiliyor.
+          </p>
+        </div>
+      </section>
+
+      <!-- Slayt 15: Sektör Kazanç Grafiği (bg: Zenginlik) -->
+      <section data-autoslide="45000" style="position:relative;">
+        <div class="bg-overlay-img" style="background-image:url('assets/images/generated_web/img_07_wealthy.jpg'); opacity:0.08;"></div>
+        <div style="padding-top:60px; position:relative; z-index:1;">
+          <span class="section-tag fade-in">Sektör Standartları</span>
+          <h2 class="fade-in d1" style="font-size:2em;">SEKTÖR STANDART KAZANÇLAR</h2>
+          <div class="accent-line"></div>
+
+          <div class="chart-container fade-in d2" style="height:400px; margin-top:24px;">
+            <canvas id="earningsChart" data-chart="earnings"></canvas>
+          </div>
+
+          <div class="glass-card fade-in d3 text-center" style="margin-top:24px; padding:20px;">
+            <p style="font-size:1.2em; font-weight:700;">
+              Sektör Ortalama Müşteri Başına:
+              <span class="text-green" style="font-size:1.3em;"> $2,000 – $10,000+</span>
+              Kurulum Ücreti
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slayt 16: Performans Verileri (bg: Pasta Grafik) -->
+      <section data-autoslide="20000" style="position:relative;">
+        <div class="bg-overlay-img" style="background-image:url('assets/images/generated_web/img_11_pie_chart.jpg'); opacity:0.12;"></div>
+        <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh; text-align:center; position:relative; z-index:1;">
+          <span class="section-tag">Performans Verileri</span>
+          <h2 class="fade-in" style="font-size:1.8em; margin-bottom:40px;">Gerçek Müşteri Sonuçları</h2>
+          <div class="stat-row" style="width:100%; max-width:1200px;">
+            <div class="stat-box glass-card green-glow-box scale-in">
+              <div class="counter-number green-glow" data-count-to="18105" data-prefix="$" style="font-size:3.5em;">$0</div>
+              <div class="counter-label mt-2">Aylık Ortalama Gelir</div>
+            </div>
+            <div class="stat-box glass-card scale-in" style="animation-delay:0.3s;">
+              <div class="counter-number" data-count-to="308960" data-prefix="$" style="font-size:3.5em;">$0</div>
+              <div class="counter-label mt-2">Toplam Ortalama Kazanç</div>
+            </div>
+            <div class="stat-box glass-card scale-in" style="animation-delay:0.6s;">
+              <div class="counter-number" data-count-to="3028" data-prefix="$" style="font-size:3.5em;">$0</div>
+              <div class="counter-label mt-2">Aylık Ort. Hizmet Bedeli</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slayt 17: Güvenilirlik -->
+      <section data-autoslide="15000">
+        <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh; text-align:center;">
+          <div class="glass-card scale-in" style="padding:48px 64px; max-width:600px;">
+            <p class="text-muted" style="font-size:0.9em; margin-bottom:16px;">UYARI</p>
+            <div style="display:flex; gap:32px; justify-content:center; margin-bottom:24px;">
+              <div>
+                <div class="counter-number text-green" data-count-to="660" style="font-size:3em;">0</div>
+                <div class="counter-label">İşletme Anketi</div>
+              </div>
+              <div>
+                <div class="counter-number" data-count-to="100" style="font-size:3em;">0</div>
+                <div class="counter-label">Katılımcı</div>
+              </div>
+            </div>
+            <p class="text-muted text-sm">Bu veriler gerçek müşterilerimizden elde edilmiş olup, bireysel sonuçlar değişkenlik gösterebilir.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================ -->
+      <!-- BÖLÜM 4: MÜŞTERİ BAŞARI HİKAYELERİ (18-22) -->
+      <!-- ============================================ -->
+
+      <!-- Slayt 18: Bölüm Başlığı -->
+      <section data-autoslide="5000">
+        <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh; text-align:center;">
+          <h2 class="shimmer-text" style="font-size:3em;">GERÇEK MÜŞTERİ SONUÇLARI</h2>
+          <div class="accent-line" style="margin:16px auto;"></div>
+        </div>
+      </section>
+
+      <!-- YENİ Slayt: Müşteri Başarı Mesajları Kolajı (Nano Banana 2) -->
+      <section data-autoslide="12000" class="slide-fullbg">
+        <div class="bg-img ken-burns" style="background-image:url('assets/images/generated_web/img_09_testimonials.jpg');"></div>
+        <div class="bg-dim" style="background:rgba(0,0,0,0.3);"></div>
+        <div class="slide-content" style="justify-content:flex-start; padding-top:80px;">
+          <div class="overlay-band scale-in">
+            <h2 style="font-size:2.2em; font-weight:900; margin:0;">
+              <span class="text-green">$55,300+</span> Toplam Öğrenci Kazancı
+            </h2>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slayt 19: Testimonial - Ahmet Yıldız -->
+      <section data-autoslide="25000">
+        <div style="display:flex; align-items:center; justify-content:center; height:100vh;">
+          <div class="testimonial-card scale-in" style="max-width:700px;">
+            <div style="display:flex; align-items:center; gap:16px; margin-bottom:20px;">
+              <div style="width:56px;height:56px;border-radius:50%;background:var(--accent-green-dim);display:flex;align-items:center;justify-content:center;font-size:1.5em;border:2px solid var(--accent-green);">AY</div>
+              <div>
+                <div class="name">Ahmet Yıldız</div>
+                <div class="role">Sistem Kurucusu</div>
+              </div>
+              <div class="stars" style="margin-left:auto;">★★★★★</div>
+            </div>
+            <div class="quote" style="font-size:1.3em;">
+              Barmenlikten aylık <span class="text-green" style="font-weight:700;">30.000$</span> kazanan bir yapay zeka işine geçti.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slayt 20: Testimonial - Mehmet Arslan -->
+      <section data-autoslide="25000">
+        <div style="display:flex; align-items:center; justify-content:center; height:100vh;">
+          <div class="testimonial-card scale-in" style="max-width:700px;">
+            <div style="display:flex; align-items:center; gap:16px; margin-bottom:20px;">
+              <div style="width:56px;height:56px;border-radius:50%;background:var(--accent-green-dim);display:flex;align-items:center;justify-content:center;font-size:1.5em;border:2px solid var(--accent-green);">MA</div>
+              <div>
+                <div class="name">Mehmet Arslan</div>
+                <div class="role">Dijital Pazarlama Girişimcisi</div>
+              </div>
+              <div class="stars" style="margin-left:auto;">★★★★★</div>
+            </div>
+            <div class="quote" style="font-size:1.3em;">
+              Kurumsal işini bıraktı, artık tam zamanlı olarak <span class="text-green" style="font-weight:700;">yüksek bütçeli AI anlaşmaları</span> yapıyor.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slayt 21: Testimonial - Elif Yaldız -->
+      <section data-autoslide="25000">
+        <div style="display:flex; align-items:center; justify-content:center; height:100vh;">
+          <div class="testimonial-card scale-in" style="max-width:700px;">
+            <div style="display:flex; align-items:center; gap:16px; margin-bottom:20px;">
+              <div style="width:56px;height:56px;border-radius:50%;background:var(--accent-green-dim);display:flex;align-items:center;justify-content:center;font-size:1.5em;border:2px solid var(--accent-green);">EY</div>
+              <div>
+                <div class="name">Elif Yaldız</div>
+                <div class="role">Medya Kurucusu</div>
+              </div>
+              <div class="stars" style="margin-left:auto;">★★★★★</div>
+            </div>
+            <div class="quote" style="font-size:1.3em;">
+              İşsizdi — şimdi ise <span class="text-green" style="font-weight:700;">kârlı bir yapay zeka uygulama ajansını</span> yönetiyor.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slayt 22: Testimonial - Emre Demir -->
+      <section data-autoslide="25000">
+        <div style="display:flex; align-items:center; justify-content:center; height:100vh;">
+          <div class="testimonial-card scale-in" style="max-width:700px;">
+            <div style="display:flex; align-items:center; gap:16px; margin-bottom:20px;">
+              <div style="width:56px;height:56px;border-radius:50%;background:var(--accent-green-dim);display:flex;align-items:center;justify-content:center;font-size:1.5em;border:2px solid var(--accent-green);">ED</div>
+              <div>
+                <div class="name">Emre Demir</div>
+                <div class="role">Ajans Kurucuları</div>
+              </div>
+              <div class="stars" style="margin-left:auto;">★★★★★</div>
+            </div>
+            <div class="quote" style="font-size:1.3em;">
+              Aylık 700$ kazanan zor durumdaki web geliştiricileriydi — şimdi <span class="text-green" style="font-weight:700;">başarılı bir AI ajansı</span> yönetiyorlar.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================ -->
+      <!-- BÖLÜM 4B: YOUTUBE VIDEO KANITLARI -->
+      <!-- ============================================ -->
+
+      <!-- Slayt: YouTube Kanıtları - 3 Video Grid -->
+      <section data-autoslide="20000">
+        <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh; text-align:center;">
+          <span class="section-tag fade-in">CANLI KANITLAR</span>
+          <h2 class="fade-in d1" style="font-size:2.2em; text-align:center;">YouTube'da <span class="text-green">200.000+</span> Görüntülenme</h2>
+          <div class="accent-line fade-in d2" style="margin:12px auto;"></div>
+          <p class="text-muted fade-in d2" style="max-width:700px; text-align:center; margin-bottom:30px;">Baturalp Tunalı'nın AI Scale App ile nasıl gelir ürettiğini anlattığı ücretsiz eğitim videoları</p>
+
+          <div class="yt-grid fade-in d3">
+            <!-- Video 1 -->
+            <a href="https://www.youtube.com/watch?v=BUZh9EfaSyk" target="_blank" class="yt-card">
+              <div class="yt-thumb-wrap">
+                <img src="assets/images/youtube/thumb_vid1.jpg" alt="Video 1">
+                <div class="yt-play-btn">&#9654;</div>
+                <span class="yt-duration">1:02:38</span>
+              </div>
+              <div class="yt-info">
+                <div class="yt-title">Yapay Zeka ile Startup Kur: 2025'te Milyoner Olmanın En Kolay Yolu</div>
+                <div class="yt-meta">Baturalp &middot; 120K+ görüntülenme</div>
+              </div>
+            </a>
+            <!-- Video 2 -->
+            <a href="https://www.youtube.com/watch?v=nzPgQYQwzZE" target="_blank" class="yt-card">
+              <div class="yt-thumb-wrap">
+                <img src="assets/images/youtube/thumb_vid2.jpg" alt="Video 2">
+                <div class="yt-play-btn">&#9654;</div>
+                <span class="yt-duration">2:01:15</span>
+              </div>
+              <div class="yt-info">
+                <div class="yt-title">Milyon Dolarlık AI SaaS Startup Kur — Kodlama Yok (Sadece 2 Saat)</div>
+                <div class="yt-meta">Baturalp &middot; 10K+ görüntülenme</div>
+              </div>
+            </a>
+            <!-- Video 3 -->
+            <a href="https://www.youtube.com/watch?v=VqL0xw6LpBI" target="_blank" class="yt-card">
+              <div class="yt-thumb-wrap">
+                <img src="assets/images/youtube/thumb_vid3.jpg" alt="Video 3">
+                <div class="yt-play-btn">&#9654;</div>
+                <span class="yt-duration">58:23</span>
+              </div>
+              <div class="yt-info">
+                <div class="yt-title">Adım Adım: AI ile Zenginlik İnşa Etme Stratejim (2025)</div>
+                <div class="yt-meta">Baturalp &middot; 75K+ görüntülenme</div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slayt: Video Embed 1 - Startup Kurulum -->
+      <section data-autoslide="45000" data-background="#000">
+        <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh; text-align:center;">
+          <h3 class="fade-in" style="font-size:1.3em; text-align:center; margin-bottom:20px; text-transform:none;">
+            <span class="text-green">&#9654;</span> Yapay Zeka ile Startup Kur — <span class="text-muted">Canlı Kesit</span>
+          </h3>
+          <div class="yt-embed-wrap fade-in d1">
+            <iframe
+              src="https://www.youtube.com/embed/BUZh9EfaSyk?start=2959&end=3060&rel=0&modestbranding=1"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <p class="text-muted fade-in d2" style="margin-top:16px; font-size:0.65em;">Baturalp Tunalı, AI Scale müfredatını ve öğrenci başarılarını anlatıyor</p>
+        </div>
+      </section>
+
+      <!-- Slayt: Video Embed 2 - ROI Tablosu -->
+      <section data-autoslide="45000" data-background="#000">
+        <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh; text-align:center;">
+          <h3 class="fade-in" style="font-size:1.3em; text-align:center; margin-bottom:20px; text-transform:none;">
+            <span class="text-green">&#9654;</span> AI SaaS Startup — <span class="text-muted">ROI Hesaplama</span>
+          </h3>
+          <div class="yt-embed-wrap fade-in d1">
+            <iframe
+              src="https://www.youtube.com/embed/nzPgQYQwzZE?start=6916&end=7020&rel=0&modestbranding=1"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <p class="text-muted fade-in d2" style="margin-top:16px; font-size:0.65em;">30-60-90 gün ROI projeksiyonu: $3,600'dan $112,000'a ölçeklendirme</p>
+        </div>
+      </section>
+
+      <!-- Slayt: Video Embed 3 - Müfredat Detayı -->
+      <section data-autoslide="45000" data-background="#000">
+        <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh; text-align:center;">
+          <h3 class="fade-in" style="font-size:1.3em; text-align:center; margin-bottom:20px; text-transform:none;">
+            <span class="text-green">&#9654;</span> AI Scale Müfredatı — <span class="text-muted">67 Ders</span>
+          </h3>
+          <div class="yt-embed-wrap fade-in d1">
+            <iframe
+              src="https://www.youtube.com/embed/VqL0xw6LpBI?start=1289&end=1390&rel=0&modestbranding=1"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <p class="text-muted fade-in d2" style="margin-top:16px; font-size:0.65em;">AI Scale eğitim platformu: Ads Stratejisi, Setter, Kaynak Kiti modülleri</p>
+        </div>
+      </section>
+
+      <!-- ============================================ -->
+      <!-- BÖLÜM 5: AI WORKFORCE PLATFORMU (Slayt 23-27) -->
+      <!-- ============================================ -->
+
+      <!-- Slayt 23: Dashboard -->
+      <section data-autoslide="30000">
+        <div style="padding-top:50px;">
+          <span class="section-tag fade-in">Avantajınız</span>
+          <h2 class="fade-in d1" style="font-size:2em;">İşletmenizin Tüm Kontrolü Sizde</h2>
+          <div class="accent-line"></div>
+
+          <div class="glass-card fade-in d2" style="margin-top:20px; padding:24px;">
+            <p style="font-size:0.8em; color:var(--text-muted); margin-bottom:16px;">İşletim Sistemi Paneli — Operasyon verilerinizi takip edin ve analiz ederek işinizi optimize edin.</p>
+            <div class="grid-2" style="gap:16px; grid-template-columns: 1fr 1fr 1fr 1fr;">
+              <div class="glass-card-sm text-center">
+                <div class="text-muted text-sm">İletişime Geçilen</div>
+                <div class="counter-number" data-count-to="1234" style="font-size:2em;">0</div>
+                <div class="text-sm text-green">↑ 12.2%</div>
+              </div>
+              <div class="glass-card-sm text-center">
+                <div class="text-muted text-sm">Olumlu Geri Dönüşler</div>
+                <div class="counter-number" data-count-to="186" style="font-size:2em;">0</div>
+                <div class="text-sm text-green">↑ 24%</div>
+              </div>
+              <div class="glass-card-sm text-center">
+                <div class="text-muted text-sm">Planlanan Görüşmeler</div>
+                <div class="counter-number" data-count-to="42" style="font-size:2em;">0</div>
+                <div class="text-sm text-green">↑ 10.5%</div>
+              </div>
+              <div class="glass-card-sm text-center">
+                <div class="text-muted text-sm">Tahsil Edilen Nakit</div>
+                <div class="counter-number" data-count-to="125400" data-prefix="$" style="font-size:2em;">$0</div>
+                <div class="text-sm text-green">↑ 28%</div>
+              </div>
+            </div>
+            <div class="grid-2 mt-3" style="gap:16px;">
+              <div class="glass-card-sm">
+                <p class="text-muted text-sm mb-2">Dönüşüm Oranları</p>
+                <p style="font-size:0.9em;">Olumlu Geri Dönüş: <strong class="text-green">15.1%</strong></p>
+                <div style="background:rgba(255,255,255,0.1);height:8px;border-radius:4px;margin-top:8px;overflow:hidden;">
+                  <div style="background:var(--accent-green);height:100%;width:31%;border-radius:4px;"></div>
+                </div>
+                <p style="font-size:0.9em; margin-top:12px;">Planlanan Görüşme: <strong class="text-green">22.6%</strong></p>
+                <div style="background:rgba(255,255,255,0.1);height:8px;border-radius:4px;margin-top:8px;overflow:hidden;">
+                  <div style="background:var(--accent-green);height:100%;width:45%;border-radius:4px;"></div>
+                </div>
+              </div>
+              <div class="glass-card-sm">
+                <p class="text-muted text-sm mb-2">Satış Performansı</p>
+                <p style="font-size:0.9em;">Yapılan Satış Görüşmeleri: <strong>38</strong> <span class="text-green text-sm">↑ 8.6%</span></p>
+                <p style="font-size:0.9em; margin-top:8px;">Kapanan Anlaşmalar: <strong>12</strong> <span class="text-green text-sm">↑ 20%</span></p>
+                <p style="font-size:0.9em; margin-top:8px;">Kapanış Oranı: <strong class="text-green" style="font-size:1.3em;">31.6%</strong> <span class="text-green text-sm">↑ 10.56</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slayt 24: AI Workforce Başlık -->
+      <section data-autoslide="5000">
+        <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh; text-align:center;">
+          <h2 class="shimmer-text" style="font-size:2.8em;">YAPAY ZEKA EKİBİNİZ</h2>
+          <p class="text-muted fade-in d1" style="font-size:1.2em;">(AI WORKFORCE)</p>
+          <div class="accent-line" style="margin:16px auto;"></div>
+        </div>
+      </section>
+
+      <!-- Slayt 25: AI Araçları Satır 1 -->
+      <section data-autoslide="20000">
+        <div style="padding-top:80px;">
+          <div class="grid-3" style="gap:24px;">
+            <div class="ai-tool-card fade-in d1">
+              <span class="icon">📢</span>
+              <div class="tool-name">REKLAM AI</div>
+              <div class="tool-desc">Sizi bu sayfaya getiren reklam kampanyasının arkasındaki yapay zeka. Milyonlarca dolarlık başarılı reklam metinleriyle eğitildi.</div>
+            </div>
+            <div class="ai-tool-card fade-in d2">
+              <span class="icon">🎬</span>
+              <div class="tool-name">İÇERİK AI</div>
+              <div class="tool-desc">Instagram, YouTube ve X üzerinde gördüğünüz her içeriği üreten ajandır. Kısa videolardan uzun yazılara kadar tüm formatlar.</div>
+            </div>
+            <div class="ai-tool-card fade-in d3">
+              <span class="icon">🤖</span>
+              <div class="tool-name">SATIŞ AI</div>
+              <div class="tool-desc">100.000'den fazla gerçek müşteri konuşmasıyla eğitildi. Onboarding, müşteri sadakati ve 7/24 destek süreçlerini yönetir.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slayt 26: AI Araçları Satır 2 -->
+      <section data-autoslide="20000">
+        <div style="padding-top:80px;">
+          <div class="grid-3" style="gap:24px;">
+            <div class="ai-tool-card fade-in d1">
+              <span class="icon">🔗</span>
+              <div class="tool-name">AI AGENT RECRUITER</div>
+              <div class="tool-desc">Verileri bağlamak, arka planda AI sistemlerini devreye almak ve çoklu şirketlerde iç süreçleri yönetmek için kullanılır.</div>
+            </div>
+            <div class="ai-tool-card fade-in d2">
+              <span class="icon">⚙️</span>
+              <div class="tool-name">CRM AI</div>
+              <div class="tool-desc">Tüm dış satış döngüsünü otomatikleştirir: müşteri adayı bulma, iletişime geçme, eleme ve toplantı ayarlama. 24/7 çalışır.</div>
+            </div>
+            <div class="ai-tool-card fade-in d3">
+              <span class="icon">✉️</span>
+              <div class="tool-name">AI COLD EMAIL WRITER</div>
+              <div class="tool-desc">İş ortaklarının sürekli yeni müşteriler kazanmak için kullandığı yapay zeka ajandır.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slayt 27: AI Araçları Satır 3 -->
+      <section data-autoslide="20000">
+        <div style="padding-top:80px;">
+          <div class="grid-3" style="gap:24px;">
+            <div class="ai-tool-card fade-in d1">
+              <span class="icon">🎯</span>
+              <div class="tool-name">AI SALES CALL ANALYZER</div>
+              <div class="tool-desc">Görüşmeleri gerçek zamanlı analiz eder, önemli içgörüleri ve kaçırılan fırsatları ortaya çıkarır.</div>
+            </div>
+            <div class="ai-tool-card fade-in d2">
+              <span class="icon">📈</span>
+              <div class="tool-name">AI GROWTH PLAN CREATOR</div>
+              <div class="tool-desc">Potansiyel müşterilere nerede ve nasıl AI çözümleri kullanabileceklerini gösteren yüksek dönüşümlü yol haritaları oluşturur.</div>
+            </div>
+            <div class="ai-tool-card fade-in d3">
+              <span class="icon">💎</span>
+              <div class="tool-name">AI OFFER CREATOR</div>
+              <div class="tool-desc">Pazar trendlerini, alıcı psikolojisini ve kanıtlanmış satış modellerini analiz ederek cazip ve yüksek dönüşümlü teklifler hazırlar.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================ -->
+      <!-- BÖLÜM 5B: EĞİTİM MÜFREDATİ (Yeni Slaytlar) -->
+      <!-- ============================================ -->
+
+      <!-- Slayt: 5 Kampüs Başlık -->
+      <section data-autoslide="5000">
+        <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh; text-align:center;">
+          <span class="section-tag fade-in">EĞİTİM İÇERİĞİ</span>
+          <h2 class="shimmer-text fade-in d1" style="font-size:3em;">5 KAMPÜS — SINIRSIZ ERİŞİM</h2>
+          <div class="accent-line fade-in d2" style="margin:16px auto;"></div>
+          <p class="text-muted fade-in d3" style="max-width:700px;">Her kampüs, sıfırdan ileri seviyeye kadar adım adım eğitim modülleri içerir.</p>
+        </div>
+      </section>
+
+      <!-- Slayt: Kampüs Grid 1 (İlk 3) -->
+      <section data-autoslide="25000">
+        <div style="padding-top:60px;">
+          <span class="section-tag">KAMPÜSLER</span>
+          <h2 style="font-size:2em; margin-bottom:30px;">Para Kazandıran <span class="text-green">Beceri Modülleri</span></h2>
+
+          <div class="grid-3" style="gap:24px;">
+            <div class="ai-tool-card fade-in d1" style="text-align:left; padding:32px;">
+              <span style="font-size:2.5em; display:block; margin-bottom:12px;">⚡</span>
+              <div class="tool-name" style="text-align:left;">N8N ile Yapay Zeka</div>
+              <div style="color:var(--accent-green); font-size:0.75em; margin:8px 0;">11 MODÜL</div>
+              <ul style="list-style:none; padding:0; margin:0;">
+                <li class="text-muted text-sm" style="padding:4px 0; border-bottom:1px solid rgba(255,255,255,0.05);">✓ Otomasyon altyapısı kurulumu</li>
+                <li class="text-muted text-sm" style="padding:4px 0; border-bottom:1px solid rgba(255,255,255,0.05);">✓ AI Agent entegrasyonu</li>
+                <li class="text-muted text-sm" style="padding:4px 0; border-bottom:1px solid rgba(255,255,255,0.05);">✓ Müşteri iş akışları</li>
+                <li class="text-muted text-sm" style="padding:4px 0;">✓ İleri seviye workflow'lar</li>
+              </ul>
+            </div>
+            <div class="ai-tool-card fade-in d2" style="text-align:left; padding:32px;">
+              <span style="font-size:2.5em; display:block; margin-bottom:12px;">🛒</span>
+              <div class="tool-name" style="text-align:left;">E-Commerce & Amazon FBA</div>
+              <div style="color:var(--accent-green); font-size:0.75em; margin:8px 0;">6 MODÜL</div>
+              <ul style="list-style:none; padding:0; margin:0;">
+                <li class="text-muted text-sm" style="padding:4px 0; border-bottom:1px solid rgba(255,255,255,0.05);">✓ Ürün seçimi ve araştırma</li>
+                <li class="text-muted text-sm" style="padding:4px 0; border-bottom:1px solid rgba(255,255,255,0.05);">✓ Lansman stratejileri</li>
+                <li class="text-muted text-sm" style="padding:4px 0; border-bottom:1px solid rgba(255,255,255,0.05);">✓ Reklam optimizasyonu</li>
+                <li class="text-muted text-sm" style="padding:4px 0;">✓ Ölçeklendirme teknikleri</li>
+              </ul>
+            </div>
+            <div class="ai-tool-card fade-in d3" style="text-align:left; padding:32px;">
+              <span style="font-size:2.5em; display:block; margin-bottom:12px;">₿</span>
+              <div class="tool-name" style="text-align:left;">Kripto Para Yatırımı</div>
+              <div style="color:var(--accent-green); font-size:0.75em; margin:8px 0;">11 MODÜL</div>
+              <ul style="list-style:none; padding:0; margin:0;">
+                <li class="text-muted text-sm" style="padding:4px 0; border-bottom:1px solid rgba(255,255,255,0.05);">✓ Temel ve teknik analiz</li>
+                <li class="text-muted text-sm" style="padding:4px 0; border-bottom:1px solid rgba(255,255,255,0.05);">✓ Risk yönetimi</li>
+                <li class="text-muted text-sm" style="padding:4px 0; border-bottom:1px solid rgba(255,255,255,0.05);">✓ DeFi ve NFT stratejileri</li>
+                <li class="text-muted text-sm" style="padding:4px 0;">✓ Portföy oluşturma</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slayt: Kampüs Grid 2 (Son 2 + Ekstra) -->
+      <section data-autoslide="25000">
+        <div style="padding-top:60px;">
+          <div class="grid-3" style="gap:24px;">
+            <div class="ai-tool-card fade-in d1" style="text-align:left; padding:32px;">
+              <span style="font-size:2.5em; display:block; margin-bottom:12px;">🎨</span>
+              <div class="tool-name" style="text-align:left;">ETSY Mağazası</div>
+              <div style="color:var(--accent-green); font-size:0.75em; margin:8px 0;">9 MODÜL</div>
+              <ul style="list-style:none; padding:0; margin:0;">
+                <li class="text-muted text-sm" style="padding:4px 0; border-bottom:1px solid rgba(255,255,255,0.05);">✓ Dijital ürün tasarımı</li>
+                <li class="text-muted text-sm" style="padding:4px 0; border-bottom:1px solid rgba(255,255,255,0.05);">✓ SEO ve listeleme</li>
+                <li class="text-muted text-sm" style="padding:4px 0; border-bottom:1px solid rgba(255,255,255,0.05);">✓ Reklam yönetimi</li>
+                <li class="text-muted text-sm" style="padding:4px 0;">✓ Pasif gelir stratejileri</li>
+              </ul>
+            </div>
+            <div class="ai-tool-card fade-in d2" style="text-align:left; padding:32px;">
+              <span style="font-size:2.5em; display:block; margin-bottom:12px;">🚀</span>
+              <div class="tool-name" style="text-align:left;">Shopify Dropshipping</div>
+              <div style="color:var(--accent-green); font-size:0.75em; margin:8px 0;">7 MODÜL</div>
+              <ul style="list-style:none; padding:0; margin:0;">
+                <li class="text-muted text-sm" style="padding:4px 0; border-bottom:1px solid rgba(255,255,255,0.05);">✓ Mağaza kurulumu</li>
+                <li class="text-muted text-sm" style="padding:4px 0; border-bottom:1px solid rgba(255,255,255,0.05);">✓ Tedarikçi bulma</li>
+                <li class="text-muted text-sm" style="padding:4px 0; border-bottom:1px solid rgba(255,255,255,0.05);">✓ Facebook & Google Ads</li>
+                <li class="text-muted text-sm" style="padding:4px 0;">✓ Ölçeklendirme ve otomasyon</li>
+              </ul>
+            </div>
+            <div class="ai-tool-card fade-in d3" style="text-align:left; padding:32px; border-color:rgba(55, 202, 55, 0.4);">
+              <span style="font-size:2.5em; display:block; margin-bottom:12px;">🏢</span>
+              <div class="tool-name" style="text-align:left;">B2B SaaS Geliştirme</div>
+              <div style="color:var(--accent-green); font-size:0.75em; margin:8px 0;">BONUS KAMPÜS</div>
+              <ul style="list-style:none; padding:0; margin:0;">
+                <li class="text-muted text-sm" style="padding:4px 0; border-bottom:1px solid rgba(255,255,255,0.05);">✓ API entegrasyonu</li>
+                <li class="text-muted text-sm" style="padding:4px 0; border-bottom:1px solid rgba(255,255,255,0.05);">✓ Ödeme sistemleri</li>
+                <li class="text-muted text-sm" style="padding:4px 0; border-bottom:1px solid rgba(255,255,255,0.05);">✓ Müşteri onboarding</li>
+                <li class="text-muted text-sm" style="padding:4px 0;">✓ SaaS büyüme modelleri</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slayt: Gerçek Proje Sonuçları -->
+      <section data-autoslide="30000">
+        <div style="padding-top:60px;">
+          <span class="section-tag">KANIT</span>
+          <h2 style="font-size:2em; margin-bottom:30px;">Öğrencilerimizin <span class="text-green">Gerçek Proje Kazançları</span></h2>
+
+          <div class="grid-3" style="gap:24px;">
+            <div class="glass-card fade-in d1" style="padding:28px; text-align:center;">
+              <div style="font-size:2.5em; font-weight:800; color:var(--accent-green);" data-count-to="5750" data-prefix="$" data-duration="2">$0</div>
+              <div class="accent-line" style="margin:12px auto; width:40px;"></div>
+              <p class="text-muted text-sm" style="margin:8px 0 0 0;">E-ticaret mağazaları için otomatik video üretim sistemi</p>
+              <div style="margin-top:12px; padding:6px 14px; background:rgba(55,202,55,0.1); border-radius:20px; display:inline-block;">
+                <span style="color:var(--accent-green); font-size:0.7em; font-weight:600;">AI + E-COMMERCE</span>
+              </div>
+            </div>
+            <div class="glass-card fade-in d2" style="padding:28px; text-align:center;">
+              <div style="font-size:2.5em; font-weight:800; color:var(--accent-green);" data-count-to="5000" data-prefix="$" data-duration="2">$0</div>
+              <div class="accent-line" style="margin:12px auto; width:40px;"></div>
+              <p class="text-muted text-sm" style="margin:8px 0 0 0;">Yerel işletme için AI sesli çağrı asistanı otomasyonu</p>
+              <div style="margin-top:12px; padding:6px 14px; background:rgba(55,202,55,0.1); border-radius:20px; display:inline-block;">
+                <span style="color:var(--accent-green); font-size:0.7em; font-weight:600;">SESLİ AI + N8N</span>
+              </div>
+            </div>
+            <div class="glass-card fade-in d3" style="padding:28px; text-align:center;">
+              <div style="font-size:2.5em; font-weight:800; color:var(--accent-green);" data-count-to="4800" data-prefix="$" data-duration="2">$0</div>
+              <div class="accent-line" style="margin:12px auto; width:40px;"></div>
+              <p class="text-muted text-sm" style="margin:8px 0 0 0;">N8N workflow otomasyon projesi — 30 günlük optimizasyon</p>
+              <div style="margin-top:12px; padding:6px 14px; background:rgba(55,202,55,0.1); border-radius:20px; display:inline-block;">
+                <span style="color:var(--accent-green); font-size:0.7em; font-weight:600;">N8N OTOMASYON</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-card fade-in d5" style="margin-top:24px; padding:16px 40px; text-align:center;">
+            <p style="font-size:0.9em;">Ortalama ilk kazanç süresi: <strong class="text-green">1–3 ay</strong> düzenli çalışma ile</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slayt: Platform Özellikleri -->
+      <section data-autoslide="20000">
+        <div style="padding-top:60px;">
+          <span class="section-tag">PLATFORM</span>
+          <h2 style="font-size:2em; margin-bottom:30px;">Sizi Başarıya Taşıyan <span class="text-green">Destek Sistemi</span></h2>
+
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:20px; padding:0 80px;">
+            <div class="glass-card fade-in d1" style="padding:24px; display:flex; align-items:flex-start; gap:16px;">
+              <span style="font-size:2em;">📊</span>
+              <div>
+                <strong>Gerçek Zamanlı Gösterge Paneli</strong>
+                <p class="text-muted text-sm" style="margin:6px 0 0 0;">İlerlemenizi, kazançlarınızı ve metriklerinizi anlık takip edin.</p>
+              </div>
+            </div>
+            <div class="glass-card fade-in d2" style="padding:24px; display:flex; align-items:flex-start; gap:16px;">
+              <span style="font-size:2em;">🌍</span>
+              <div>
+                <strong>Küresel Topluluk Erişimi</strong>
+                <p class="text-muted text-sm" style="margin:6px 0 0 0;">Binlerce girişimciyle networking, fikir paylaşımı ve iş birliği.</p>
+              </div>
+            </div>
+            <div class="glass-card fade-in d3" style="padding:24px; display:flex; align-items:flex-start; gap:16px;">
+              <span style="font-size:2em;">🎓</span>
+              <div>
+                <strong>Haftalık Canlı Eğitimler</strong>
+                <p class="text-muted text-sm" style="margin:6px 0 0 0;">Her hafta uzman eğitmenlerle canlı grup koçluk seansları. Tamamı kayıt altında.</p>
+              </div>
+            </div>
+            <div class="glass-card fade-in d4" style="padding:24px; display:flex; align-items:flex-start; gap:16px;">
+              <span style="font-size:2em;">🛡️</span>
+              <div>
+                <strong>24/7 Mentor Desteği</strong>
+                <p class="text-muted text-sm" style="margin:6px 0 0 0;">Doğrulanmış profesyonellerden her an destek ve yönlendirme alın.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================ -->
+      <!-- BÖLÜM 6: YOL HARİTASI (Slayt 28-30) -->
+      <!-- ============================================ -->
+
+      <!-- Slayt 28: Başarıya Giden Yol Başlık -->
+      <section data-autoslide="5000">
+        <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh; text-align:center;">
+          <h2 class="shimmer-text" style="font-size:3em;">BAŞARIYA GİDEN YOL</h2>
+          <div class="accent-line" style="margin:16px auto;"></div>
+        </div>
+      </section>
+
+      <!-- Slayt 29: 5 Adım Yol Haritası -->
+      <section data-autoslide="45000">
+        <div style="padding-top:50px;">
+          <span class="section-tag">5 Adım</span>
+          <h2 style="font-size:1.8em; margin-bottom:30px;">Baturalp Tunalı — <span class="text-green">Cebinizde 7/24 Mentorluk</span></h2>
+
+          <div class="vertical-timeline">
+            <div class="timeline-item" data-step="1">
+              <div class="glass-card-sm">
+                <strong class="text-green">Öğren</strong>
+                <p class="text-muted text-sm" style="margin:4px 0 0 0;">Temel mantığı kavra: AI Scale App nedir, hangi iş modelini çözüyor?</p>
+              </div>
+            </div>
+            <div class="timeline-item" data-step="2">
+              <div class="glass-card-sm">
+                <strong class="text-green">Kur</strong>
+                <p class="text-muted text-sm" style="margin:4px 0 0 0;">Hedef kitlenize uygun optimize edilmiş, özel olarak hazırlanmış bir LinkedIn profili, 72 saat içinde hazır.</p>
+              </div>
+            </div>
+            <div class="timeline-item" data-step="3">
+              <div class="glass-card-sm">
+                <strong class="text-green">Paketle</strong>
+                <p class="text-muted text-sm" style="margin:4px 0 0 0;">Basit araçlarla altyapını kur: n8n, GoHighLevel, CRM bağlantıları, otomasyonlar.</p>
+              </div>
+            </div>
+            <div class="timeline-item" data-step="4">
+              <div class="glass-card-sm">
+                <strong class="text-green">Sat</strong>
+                <p class="text-muted text-sm" style="margin:4px 0 0 0;">Çözümü ürün haline getir.</p>
+              </div>
+            </div>
+            <div class="timeline-item" data-step="5">
+              <div class="glass-card-sm">
+                <strong class="text-green">Ölçekle</strong>
+                <p class="text-muted text-sm" style="margin:4px 0 0 0;">Aynı sistemi farklı nişlere kopyala globalleş.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slayt 30: Müşteri Yolculuğu -->
+      <section data-autoslide="30000">
+        <div style="padding-top:60px;">
+          <span class="section-tag fade-in">Müşteri Yolculuğu</span>
+          <h2 class="fade-in d1" style="font-size:2em;">Başarıya Giden 4 Adım</h2>
+          <div class="accent-line"></div>
+
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-top:30px;">
+            <div class="glass-card fade-in d2">
+              <div style="display:flex; align-items:center; gap:12px; margin-bottom:8px;">
+                <div class="step-number">1</div>
+                <strong>Altyapıyı Kur</strong>
+              </div>
+              <p class="text-muted text-sm">Hazır n8n altyapılarını doğru hedef kitleyle buluştur, müşterilerin ihtiyaçlarına hızlı ve pratik çözümler sunarsın.</p>
+            </div>
+            <div class="glass-card fade-in d3">
+              <div style="display:flex; align-items:center; gap:12px; margin-bottom:8px;">
+                <div class="step-number">2</div>
+                <strong>Müşteri Bul</strong>
+              </div>
+              <p class="text-muted text-sm">Demo ürün üzerinden, e-posta ve reklam stratejileriyle potansiyel müşterilere ulaşır, dikkatlerini çekersin.</p>
+            </div>
+            <div class="glass-card fade-in d4">
+              <div style="display:flex; align-items:center; gap:12px; margin-bottom:8px;">
+                <div class="step-number">3</div>
+                <strong>Satış Yap</strong>
+              </div>
+              <p class="text-muted text-sm">Müşteriyle satış görüşmelerine girer, ihtiyaçlarını analiz ederek en uygun çözümü sunarsın.</p>
+            </div>
+            <div class="glass-card fade-in d5">
+              <div style="display:flex; align-items:center; gap:12px; margin-bottom:8px;">
+                <div class="step-number">4</div>
+                <strong>Büyüt</strong>
+              </div>
+              <p class="text-muted text-sm">Müşteriye hizmeti teslim ederken, ek ihtiyaçlarını belirleyip çapraz satış ve ileri satış fırsatlarını değerlendirirsin.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================ -->
+      <!-- BÖLÜM 7: MENTORLUK (Slayt 31-32) -->
+      <!-- ============================================ -->
+
+      <!-- Slayt 31: Mentorluk -->
+      <section data-autoslide="30000">
+        <div style="padding-top:60px;">
+          <span class="section-tag fade-in">Mentorluk</span>
+          <h2 class="fade-in d1" style="font-size:2.2em;">BATURALP TUNALI</h2>
+          <p class="text-green fade-in d2" style="font-size:1em;">Cebinizde 7/24 Mentorluk</p>
+          <div class="accent-line"></div>
+
+          <div style="margin-top:24px;">
+            <ul class="check-list">
+              <li><span class="check-icon">✓</span> Hayal edin; size mentorluk yapıyorum ve uzman tavsiyesiyle cevap veriyorum.</li>
+              <li><span class="check-icon">✓</span> 10 milyon dolarlık bir yapay zeka işi kurarken edindiğim tüm stratejiler, atılımlar ve dersler seninle.</li>
+              <li><span class="check-icon">✓</span> Gerçek koçluk konuşmaları analiz edildi — bu bir teori değil, bizzat sorun çözülen oturumlar.</li>
+              <li><span class="check-icon">✓</span> <strong>1'e 1 Mentorluk</strong> – Kişisel Gelişim Ortaklarımızla. Uzman ekibimizin tamamı doğrudan sizinle çalışıyor.</li>
+              <li><span class="check-icon">✓</span> Benim 10 yılda öğrendiğim her şeye, sen anında erişiyorsun.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slayt 32: Güvenilirlik Sayıları -->
+      <section data-autoslide="20000">
+        <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh; text-align:center;">
+          <div class="stat-row" style="width:100%; max-width:1200px;">
+            <div class="stat-box glass-card green-glow-box scale-in">
+              <div class="counter-number text-green" data-count-to="3000" style="font-size:3.5em;">0</div>
+              <div style="font-size:0.9em; font-weight:700; margin-top:4px;">MÜŞTERİ</div>
+              <div class="counter-label">Baturalp'in uzmanlığında yapılan detaylı müşteri görüşmeleri</div>
+            </div>
+            <div class="stat-box glass-card scale-in" style="animation-delay:0.3s;">
+              <div class="counter-number" data-count-to="10000" data-suffix="+" style="font-size:3.5em;">0</div>
+              <div style="font-size:0.9em; font-weight:700; margin-top:4px;">KOÇLUK MESAJI</div>
+              <div class="counter-label">Gerçek müşteri etkileşimlerinden alınmış, doğrudan uygulanabilir tavsiyeler</div>
+            </div>
+            <div class="stat-box glass-card scale-in" style="animation-delay:0.6s;">
+              <div class="counter-number" data-count-to="5" data-prefix="$" data-suffix="M" style="font-size:3.5em;">$0</div>
+              <div style="font-size:0.9em; font-weight:700; margin-top:4px;">YILLIK GELİR</div>
+              <div class="counter-label">Gerçek müşteri deneyimlerine dayalı, kanıtlanmış stratejilerden oluşan içerik</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Yeni Slayt: NEDEN ŞİMDİ? (Video 2 ilham) -->
+      <section data-autoslide="25000">
+        <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh; text-align:center;">
+          <span class="section-tag fade-in">Zihniyet</span>
+          <h2 class="fade-in d1" style="font-size:2.8em; margin-bottom:40px;">KAYNAKLARINIZ DEĞİL,<br><span class="text-green">BECERİKLİLİĞİNİZ</span> FARK YARATIR</h2>
+          <div class="accent-line" style="margin-bottom:40px;"></div>
+
+          <div style="display:flex; align-items:center; gap:40px; justify-content:center;">
+            <div class="glass-card fade-in d2" style="padding:40px; text-align:center; opacity:0.5; min-width:280px;">
+              <div style="font-size:3em; margin-bottom:12px;">📉</div>
+              <div style="font-size:1.4em; font-weight:700; color:var(--text-muted);">Mevcut Kaynaklar</div>
+              <p class="text-muted text-sm" style="margin-top:8px;">Sınırlı bütçe, az deneyim, belirsizlik...</p>
+            </div>
+            <div style="font-size:4em; color:var(--accent-green); font-weight:900;" class="fade-in d3">></div>
+            <div class="glass-card highlighted fade-in d4" style="padding:40px; text-align:center; min-width:280px; border-color:var(--accent-green);">
+              <div style="font-size:3em; margin-bottom:12px;">🚀</div>
+              <div style="font-size:1.4em; font-weight:700; color:var(--accent-green);">Beceriklilik</div>
+              <p class="text-muted text-sm" style="margin-top:8px;">Doğru sistem, doğru mentorluk, hemen aksiyon.</p>
+            </div>
+          </div>
+
+          <p class="fade-in d5 text-muted" style="margin-top:40px; font-size:1.1em; max-width:700px;">
+            Bugün sahip olduğunuz kaynaklar, yarın ulaşacağınız yeri belirlemez.<br>
+            <strong class="text-green">Doğru adımı atmak</strong> belirler.
+          </p>
+        </div>
+      </section>
+
+      <!-- ============================================ -->
+      <!-- BÖLÜM 8: FİYATLANDIRMA & KAPANIŞ (33-38) -->
+      <!-- ============================================ -->
+
+      <!-- Slayt 33: Değer Yığını -->
+      <section data-autoslide="40000">
+        <div style="padding-top:50px;">
+          <h2 class="shimmer-text fade-in" style="font-size:2.4em;">BUGÜN ELDE EDECEĞİNİZ HER ŞEY</h2>
+          <div class="accent-line"></div>
+
+          <div style="margin-top:24px;">
+            <ul class="check-list" style="font-size:1.05em;">
+              <li><span class="check-icon">✓</span> Çözümlerinize hazır Yapay Zeka müşterilerine tam erişim</li>
+              <li><span class="check-icon">✓</span> Kişisel gelişim ortaklarımızla bire bir mentorluk</li>
+              <li><span class="check-icon">✓</span> Baturalp Tunalı ile cebinizde 7/24 uzman rehberlik</li>
+              <li><span class="check-icon">✓</span> Tam kapsamlı Yapay Zeka İşletme Başlangıç Sistemi (Launchpad)</li>
+              <li><span class="check-icon">✓</span> Sizin yerinize satışları kapatan profesyonel satış ekibi</li>
+              <li><span class="check-icon">✓</span> Her satışı anlık izleyebileceğiniz gerçek zamanlı kontrol paneli</li>
+              <li><span class="check-icon">✓</span> <strong>$33.000 değerinde</strong> araç ve sistem pakete dahil</li>
+              <li><span class="check-icon">✓</span> 30 gün içinde tamamen kurulmuş ve faaliyete geçmiş bir iş modeli</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slayt 34: Fiyat Reveal -->
+      <section data-autoslide="30000">
+        <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh; text-align:center;">
+          <span class="section-tag">Katılım Fiyatı</span>
+
+          <div class="pricing-card scale-in" style="max-width:550px; margin-top:24px;">
+            <p style="font-size:1em; color:var(--text-muted); margin-bottom:8px;">AI SCALE APP — FETİH PLANI</p>
+            <div class="price price-blur">₺15,000</div>
+            <p class="text-muted text-sm" style="margin-bottom:24px;">Tek seferlik ödeme</p>
+            <div style="border-top:1px solid var(--border-card); padding-top:20px; text-align:left;">
+              <ul class="check-list" style="font-size:0.8em;">
+                <li class="visible"><span class="check-icon">✓</span> Yapay Zeka Sistemleri Uzmanı ile onboarding görüşmesi</li>
+                <li class="visible"><span class="check-icon">✓</span> Tüm eğitim içerik kütüphanesine erişim</li>
+                <li class="visible"><span class="check-icon">✓</span> Haftada 4 grup koçluk görüşmesi</li>
+                <li class="visible"><span class="check-icon">✓</span> Satış pazarlama eğitim modülleri</li>
+                <li class="visible"><span class="check-icon">✓</span> Hazır yapay zeka araçlarının tümüne erişim</li>
+              </ul>
+            </div>
+            <div style="margin-top:20px;">
+              <span class="badge-green">₺5,000 değerinde AI Başlangıç Paketi HEDİYE</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slayt 35: Karar Senin -->
+      <section data-autoslide="30000">
+        <div style="padding-top:60px;">
+          <h2 class="fade-in" style="font-size:2.4em;">KARAR SENİN</h2>
+          <div class="accent-line"></div>
+
+          <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:24px; margin-top:40px; padding:0 60px;">
+            <div class="option-card fade-in d1">
+              <div style="display:flex; align-items:center; gap:12px; margin-bottom:16px;">
+                <div style="width:50px;height:50px;border-radius:12px;background:rgba(255,255,255,0.05);display:flex;align-items:center;justify-content:center;font-size:0.8em;color:var(--text-muted);">SEÇENEK 1</div>
+              </div>
+              <strong>Kendi Başına Yap</strong>
+              <p class="text-muted text-sm" style="margin-top:8px;">Tüm bunları kendi başına öğrenmek ve uygulamak için yıllar harca.</p>
+            </div>
+            <div class="option-card fade-in d2">
+              <div style="display:flex; align-items:center; gap:12px; margin-bottom:16px;">
+                <div style="width:50px;height:50px;border-radius:12px;background:rgba(255,255,255,0.05);display:flex;align-items:center;justify-content:center;font-size:0.8em;color:var(--text-muted);">SEÇENEK 2</div>
+              </div>
+              <strong>Başlamak için tereddüt et</strong>
+              <p class="text-muted text-sm" style="margin-top:8px;">Eticaret, Kripto gibi trendler gibi buna geç kal.</p>
+            </div>
+            <div class="option-card highlighted fade-in d3">
+              <div style="display:flex; align-items:center; gap:12px; margin-bottom:16px;">
+                <div style="width:50px;height:50px;border-radius:12px;background:var(--accent-green-dim);display:flex;align-items:center;justify-content:center;font-size:0.8em;color:var(--accent-green);font-weight:700;">SEÇENEK 3</div>
+              </div>
+              <strong class="text-green">Uzmanlara Fırsatı Yakala</strong>
+              <p class="text-muted text-sm" style="margin-top:8px;">Zamanını, enerjini ve paranı koru devrin fırsatında pozisyon al.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slayt 36: Risksiz Garanti (bg: Garanti Rozeti) -->
+      <section data-autoslide="30000" style="position:relative;">
+        <div class="bg-overlay-img" style="background-image:url('assets/images/generated_web/img_14_guarantee.jpg'); opacity:0.1;"></div>
+        <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh; text-align:center; position:relative; z-index:1;">
+          <div class="shield-icon scale-in" style="margin-bottom:16px;">
+            <svg viewBox="0 0 80 80" width="80" height="80">
+              <path d="M40 8 L68 22 L68 44 C68 60 55 72 40 76 C25 72 12 60 12 44 L12 22 Z" stroke="#37ca37" stroke-width="2.5" fill="none" stroke-dasharray="500" stroke-dashoffset="500" style="animation: drawPath 2s ease forwards;"/>
+              <path d="M28 42 L36 50 L54 32" stroke="#37ca37" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="100" stroke-dashoffset="100" style="animation: drawPath 1.5s ease 1s forwards;"/>
+            </svg>
+          </div>
+          <h2 class="shimmer-text fade-in" style="font-size:2.4em;">PARANIZI GERİ KAZANIN GARANTİSİ</h2>
+          <div class="accent-line" style="margin:16px auto;"></div>
+
+          <p class="text-muted fade-in d1" style="font-size:1em; max-width:600px; margin-bottom:24px;">
+            Sistemi uygulayın, adımları takip edin. Sonuç alamazsanız, yatırımınız güvende.
+          </p>
+
+          <div class="guarantee-grid fade-in d2" style="margin-top:12px;">
+            <div class="guarantee-card">
+              <div class="check">✓</div>
+              <p><strong>%100 Memnuniyet</strong> garantisi</p>
+            </div>
+            <div class="guarantee-card">
+              <div class="check">✓</div>
+              <p>Her şeyi denemeniz için <strong class="text-green">90 gün</strong> süreniz var</p>
+            </div>
+            <div class="guarantee-card">
+              <div class="check">✓</div>
+              <p>Tek şart: Günde <strong class="text-green">2 küçük adım</strong> düzenli uygulayın</p>
+            </div>
+            <div class="guarantee-card">
+              <div class="check">✓</div>
+              <p>Uzmanlarla birlikte <strong class="text-green">sektörü takip edin</strong></p>
+            </div>
+          </div>
+
+          <div class="glass-card fade-in d4" style="margin-top:24px; padding:16px 40px; border:1px solid var(--accent-green);">
+            <p class="text-green" style="font-size:1.4em; font-weight:800;">Kazananların Arasına Katıl!</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Vizyon Slaytı (Video 2 ilham - 10,000 Millionaires) -->
+      <section data-autoslide="20000">
+        <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh; text-align:center;">
+          <h2 class="fade-in" style="font-size:2em; color:var(--text-muted); font-weight:400;">Hedefimiz</h2>
+          <div class="fade-in d1" style="font-size:4em; font-weight:900; margin:16px 0;">
+            <span class="text-green counter-number" data-count-to="10000" style="font-size:1em;">0</span>
+          </div>
+          <h2 class="shimmer-text fade-in d2" style="font-size:2.5em;">BAŞARILI GİRİŞİMCİ</h2>
+          <div class="accent-line" style="margin:20px auto;"></div>
+          <p class="text-muted fade-in d3" style="font-size:1.2em; max-width:600px; line-height:1.6;">
+            Online iş dünyasında <span class="text-green" style="font-weight:700;">finansal özgürlüğe</span> ulaşmış<br>
+            bir topluluk oluşturuyoruz. Sıradaki sen misin?
+          </p>
+        </div>
+      </section>
+
+      <!-- YENİ Slayt: Kötü Borç vs İyi Yatırım (Nano Banana 2) -->
+      <section data-autoslide="15000" class="slide-fullbg">
+        <div class="bg-img" style="background-image:url('assets/images/generated_web/img_10_bad_good_debt.jpg');"></div>
+        <div class="bg-dim" style="background:rgba(0,0,0,0.4);"></div>
+        <div class="slide-content">
+          <div style="display:flex; gap:300px; align-items:center;">
+            <div class="overlay-band fade-in" style="text-align:center;">
+              <h3 style="font-size:1.8em; font-weight:900; color:#ff4444; margin:0;">KÖTÜ BORÇ</h3>
+              <p class="text-muted" style="margin-top:8px; font-size:0.9em;">Lüks tüketim, kumar</p>
+            </div>
+            <div class="overlay-band fade-in d2" style="text-align:center;">
+              <h3 style="font-size:1.8em; font-weight:900; color:var(--accent-green); margin:0;">İYİ YATIRIM</h3>
+              <p class="text-muted" style="margin-top:8px; font-size:0.9em;">Eğitim, beceri, gelecek</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- YENİ Slayt: Golden Ticket VIP (Nano Banana 2) -->
+      <section data-autoslide="12000" class="slide-fullbg">
+        <div class="bg-img" style="background-image:url('assets/images/generated_web/img_13_golden_ticket.jpg');"></div>
+        <div class="bg-dim" style="background:rgba(0,0,0,0.35);"></div>
+        <div class="slide-content">
+          <div class="overlay-band scale-in">
+            <h2 style="font-size:2.5em; font-weight:900; margin:0;">
+              <span style="color:#ffd700;">GOLDEN TICKET</span> VIP
+            </h2>
+            <p class="text-muted" style="margin-top:12px; font-size:1.1em;">
+              Değeri: <span style="color:#ffd700; font-weight:700;">$2,000+</span> — İlk kayıt olanlara <span class="text-green">ÜCRETSİZ</span>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- YENİ Slayt: Sınırlı Kontenjan 97 Kişi (Nano Banana 2) -->
+      <section data-autoslide="15000" class="slide-fullbg">
+        <div class="bg-img" style="background-image:url('assets/images/generated_web/img_12_scarcity.jpg');"></div>
+        <div class="bg-dim" style="background:rgba(0,0,0,0.3);"></div>
+        <div class="slide-content">
+          <div class="overlay-band scale-in scarcity-label">
+            <h2 style="font-size:3em; font-weight:900; margin:0; letter-spacing:0.05em;">
+              SADECE <span class="text-green">97</span> KİŞİ
+            </h2>
+            <p class="text-muted" style="margin-top:12px; font-size:1.1em;">Kontenjan dolmak üzere — Yerinizi ayırtın</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Son CTA (Enhanced with urgency from Video 2) -->
+      <section data-autoslide="60000">
+        <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh; text-align:center;">
+          <img src="assets/images/screenshots/fiyat_p1_img2.png" alt="AI Scale Logo" style="width:100px; height:100px; margin-bottom:24px;" class="scale-in" onerror="this.style.display='none'">
+
+          <h2 class="fade-in d1" style="font-size:2.2em; margin-bottom:16px;">Hemen Başla</h2>
+
+          <p class="text-muted fade-in d2" style="margin-bottom:24px; font-size:1em;">
+            Sınırlı kontenjan — Yerinizi hemen ayırtın
+          </p>
+
+          <div class="browser-bar fade-in d3">
+            <span class="shimmer-text" style="font-size:1em;">aiscaleapp.com/firsat</span>
+            <span class="cursor-icon">🖱️</span>
+          </div>
+
+          <div style="display:flex; gap:24px; margin-top:32px;">
+            <div class="glass-card fade-in d4" style="padding:16px 24px; text-align:center;">
+              <div style="font-size:1.5em;">📞</div>
+              <div class="text-sm" style="margin-top:4px;">Ücretsiz Danışmanlık</div>
+            </div>
+            <div class="glass-card fade-in d5" style="padding:16px 24px; text-align:center;">
+              <div style="font-size:1.5em;">🛡️</div>
+              <div class="text-sm" style="margin-top:4px;">90 Gün Garanti</div>
+            </div>
+            <div class="glass-card fade-in d6" style="padding:16px 24px; text-align:center;">
+              <div style="font-size:1.5em;">🎓</div>
+              <div class="text-sm" style="margin-top:4px;">5 Kampüs Erişimi</div>
+            </div>
+          </div>
+
+          <p class="text-muted fade-in d6" style="margin-top:24px; font-size:0.85em;">
+            Yapay Zeka ile Zenginlik Yaratmayı Öğrenin
+          </p>
+        </div>
+      </section>
+
+    </div><!-- /slides -->
+  </div><!-- /reveal -->
+
+  <!-- Persistent CTA Footer Banner (appears from slide 22 onwards) -->
+  <div id="cta-footer" class="cta-footer cta-hidden">
+    <div class="cta-banner">
+      <span class="cta-pulse-dot"></span>
+      <span class="cta-url">aiscaleapp.com/firsat</span>
+    </div>
+  </div>
+
+  <!-- Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles-engine@2.12.0/tsparticles.engine.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles-slim@2.12.0/tsparticles.slim.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+
+  <!-- Custom Scripts -->
+  <script src="assets/js/particles-config.js"></script>
+  <script src="assets/js/presentation.js"></script>
+</body>
+</html>
